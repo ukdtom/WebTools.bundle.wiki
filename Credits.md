@@ -7,10 +7,10 @@ This plugin was made by a combined effort of the following people:
 * [dane22](https://forums.plex.tv/profile/dane22), a Plex community member (ukdtom on GitHub) (Back end)
 
 ## Custom Themes
-[trumpy81](https://forums.plex.tv/u/trumpy81/activity)
+[trumpy81](https://forums.plex.tv/u/trumpy81/summary)
 
 ## Wiki
-[trumpy81](https://forums.plex.tv/u/trumpy81/activity)
+[trumpy81](https://forums.plex.tv/u/trumpy81/summary)
 
 ## Translations
 A **huge** thanks goes out to all the people that helped in translating WebTools.
