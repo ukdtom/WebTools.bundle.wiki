@@ -22,6 +22,7 @@ If you want/need to install WebTools manually, follow these steps:
 * If running Linux or Mac OS X, also make sure that the user running Plex Media Server has the correct permissions to the WebTools.bundle directory and it's contents.
 
 Your Plug-ins folder should look something like this after manually installing WebTools.
+
 ![](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Installation/IWT-image01.png)
 
 YUN = Your User Name.
