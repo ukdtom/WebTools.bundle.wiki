@@ -8,7 +8,7 @@ Here you can change the language that WebTools uses to display the text with. Yo
 
 The percentage indicates how many text strings have been converted to that language.
 
-NOTE: We are no longer accepting translators, since this plugin is reaching end-of-life
+**NOTE**: We are no longer accepting translators, since this plugin is reaching end-of-life
 If the percentage for your language is not 100%, it means that we have not yet translated all the strings to your language, and as such we could use your help ~here~.
 
 Clicking on the 'Force Language Translation Update` button will update your language with what's current on the translation site.
