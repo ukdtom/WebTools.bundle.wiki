@@ -13,7 +13,7 @@ If the percentage for your language is not 100%, it means that we have not yet t
 
 Clicking on the 'Force Language Translation Update` button will update your language with what's current on the translation site.
 
-All text strings start out as English, but by clicking on the [POEditor] link, you can join up to help correct the text strings for your language and change those English text strings to text strings in your language.
+All text strings start out as English, but by clicking on the POEditor ~link~, you can join up to help correct the text strings for your language and change those English text strings to text strings in your language.
 
 ***
 
