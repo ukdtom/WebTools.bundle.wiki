@@ -14,13 +14,13 @@
 
 WebTools is a plug-in designed to help users of Plex Media Server, organise and maintain their media and server.
 
-**Note:** Before using WebTools, you must have a fully installed and working Plex Media Server installation. To download and to configure Plex Media Server, see the support pages at [Plex](https://support.plex.tv/hc/en-us).
+**Note:** Plex will be removing plug-ins completely in the near future. The WebTools plug-in is no longer being developed. You may be happy to know that WebTools-NG is currently being developed to fill the void left by a lack of plug-in support by Plex.
 
-For information about how to install and use the WebTools plug-in, **use the menu on the right hand side of the screen.**
+WebTools-NG is a standalone program designed to run on PC/Mac/Linux machines and can access your Plex server no matter where it is located.
 
-A huge thanks goes to our friends @ [POEditor](https://poeditor.com), since they kindly provided us with a [translation site](https://poeditor.com/join/project/8uRxEmAE4M) for free, since WebTools is an Open-Source project
+See the [WebTools-NG Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki) for more details.
 
-**Note:** If you find any mistakes or omissions in this wiki, please alert [trumpy81](https://forums.plex.tv/u/trumpy81/summary), thanks!
+This Wiki remains for those still using the plug-in.
 
 ***
 
