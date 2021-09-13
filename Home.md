@@ -20,6 +20,8 @@ You may be happy to know that WebTools-NG is currently being developed to fill t
 
 WebTools-NG is a standalone program designed to run on PC/Mac/Linux machines and can access your Plex server no matter where it is located.
 
+Unfortunately, it does not have all of the features of the plug-in just yet, but more features are in the pipeline, when time permits.
+
 See the [WebTools-NG Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki) for more details.
 
 This Wiki remains for those still using the plug-in.
