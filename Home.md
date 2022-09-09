@@ -11,7 +11,7 @@
 
 ***
 
-## The WebTools Plex plugin is No longer in development. Please try WebTools-NG, a standalone program that runs on a PC/Laptop. Visit the [WebTools-NG Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki) for details.
+## The WebTools Plex plugin is No longer in development. Please try WebTools-NG, a standalone program that runs on a PC/Laptop. Visit the [WebTools-NG Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki) for full details.
 
 ### This site remains as a legacy only!
 
