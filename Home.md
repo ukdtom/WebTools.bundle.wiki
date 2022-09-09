@@ -11,6 +11,7 @@
 
 ***
 
+## The WebTools Plex plugin is No longer in development. Please try WebTools-NG, a standalone program that runs on a PC/Laptop. Visit the [WebTools-NG Wiki](https://github.com/WebTools-NG/WebTools-NG/wiki) for details.
 
 WebTools is a plug-in designed to help users of Plex Media Server, organise and maintain their media and server.
 
