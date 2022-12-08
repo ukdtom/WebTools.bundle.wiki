@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Logs (PMS)
+# Logs (PMS)
 
 When you enter the Log Viewer Tool you will be presented with a similar view as shown in the image below:
 ![](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logs/LV-image01.png)
