@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Theme
+# Theme
 
 Clicking on the Theme menu button will present you with a number of buttons. Each button represents a set, or theme, of colours to be used by WebTools.
 
