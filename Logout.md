@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Logout
+# Logout
 
 You may ask why a Logout button is needed. If you are accessing WebTools on a publicly available workstation or you simply want to keep prying eyes from messing with your server, then WebTools provides this invaluable option.
 
