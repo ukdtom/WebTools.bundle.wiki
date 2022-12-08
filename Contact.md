@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Contact
+# Contact
 
 The WebTools Development team urge you to use the [[Plex/WebTools forum thread|WT-Forum]] if you have a support question regarding WebTools.
 
