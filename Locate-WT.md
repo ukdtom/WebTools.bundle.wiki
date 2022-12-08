@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Locating WebTools
+# Locating WebTools
 
 Plex Media Server offers many plug-ins under the title of _Plugins_ (formerly named Channels). These channels or plug-ins offer a wide variety of services and this is where you will find WebTools.
 
