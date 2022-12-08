@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Language
+# Language
 
 Clicking on the Language menu button will present you with the following screen:
 
