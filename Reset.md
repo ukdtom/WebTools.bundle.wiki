@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Factory Reset
+# Factory Reset
 
 ### WebTools Menu
 The Factory Reset will return WebTools to the same condition it was in, the very first time you installed WebTools.
