@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) WT Github 
+# WT Github 
 
 The WT Github button will take you to the [WebTools Github Repository](https://github.com/ukdtom/WebTools.bundle) where you can download the [latest version](https://github.com/ukdtom/WebTools.bundle/releases/latest) of WebTools for manual installation.
 
