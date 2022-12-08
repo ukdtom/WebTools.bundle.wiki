@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) WT Forum 
+# WT Forum 
 
 The WT Forum button will take you to the [WebTools](https://forums.plex.tv/t/206843) forum pages on the Plex forums website.
 
