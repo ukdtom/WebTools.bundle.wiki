@@ -1,4 +1,6 @@
 ## WebTools 4 Plex
+
+## **Note:** _This project is no longer being developed. Please see https://github.com/WebTools-NG/WebTools-NG/wiki_
 * [[Home|Home]]
 * [[About WebTools|About]]
 * [[Installing WebTools|Install]]
