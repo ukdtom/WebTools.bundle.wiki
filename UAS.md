@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) UAS (Unsupported App Store)
+# UAS (Unsupported App Store)
 
 ## About the UAS
 The Unsupported Appstore (UAS) is a module running under the WebTools bundle, and is meant to ease the process of finding, downloading, installing, updating and (if need be) uninstalling **Unsupported** Plex plug-ins.
