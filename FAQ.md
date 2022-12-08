@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Frequently Asked Questions
+# Frequently Asked Questions
 
 **Note:** This page is constantly updated, and is based on the feedback from the [Plex Forums support thread:](https://forums.plex.tv/discussion/288191)
 
