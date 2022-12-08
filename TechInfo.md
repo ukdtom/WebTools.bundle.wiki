@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) TechInfo
+# TechInfo
 
 The TechInfo tool module will show some technical information about your Plex Media Server.
 
