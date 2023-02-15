@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped!!
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # Subtitles
 
 When you click on the Subtitles button on the Tool menu you will be presented with a list of your libraries that you have set up in your Plex Media Server as shown in the image below.
