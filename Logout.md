@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped!!
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # Logout
 
 You may ask why a Logout button is needed. If you are accessing WebTools on a publicly available workstation or you simply want to keep prying eyes from messing with your server, then WebTools provides this invaluable option.
