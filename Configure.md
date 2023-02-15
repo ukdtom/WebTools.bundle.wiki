@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped!!
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # Configure WebTools
 
 In order to configure WebTools, open the Plex home page in your Web Browser and then click on Channels [Now named Plugins] (See: * [[Locating WebTools|Locate-WT]]) and locate the WebTools poster. Now move your mouse over the poster until you see the icons as shown below. Click on the Gear icon (shown in the red box).
