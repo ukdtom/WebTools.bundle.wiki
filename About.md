@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped.
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # About WebTools 
 
 WebTools is a plug-in, that contains a few tool modules that will assist you in running a [Plex Media Server](https://www.plex.tv/)
