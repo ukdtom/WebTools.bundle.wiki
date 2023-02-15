@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped!!
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # Locating WebTools
 
 Plex Media Server offers many plug-ins under the title of _Plugins_ (formerly named Channels). These channels or plug-ins offer a wide variety of services and this is where you will find WebTools.
