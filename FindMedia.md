@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped!!
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # ![Logo](https://github.com/ukdtom/WebTools.bundle/blob/master/Wiki/WebTools/Logos/WebTools-48x48.png) Find Media
 
 Upon entering the FindMedia tool module you will be presented with a similar view to that shown below. All of your Plex libraries will be displayed and you can choose any library to scan for missing media or unmatched media.
