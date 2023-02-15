@@ -1,3 +1,9 @@
+# Since Plex announced that plugins would be removed, some time ago, all development of WebTools.bundle has stopped!!
+### See the [WebTools-NG](https://github.com/WebTools-NG/WebTools-NG/wiki) Wiki for details of the replacement application.  
+### These pages remain as a legacy only!
+
+***
+
 # Playlists
 
 The Playlists tool module will allow you to copy your playlists to other users and will also allow you to download or delete existing playlists, as well as import a downloaded playlist from WebTools.
